@@ -3,14 +3,8 @@
 using namespace std;
 
 int main(){
-    return 0;
-
-}
-
-
-
-/*
-void merge(int* nums1, int nums1Size, int m, int* nums2, int nums2Size, int n) {
+    
+    void merge(int* nums1, int nums1Size, int m, int* nums2, int nums2Size, int n) {
     int arr[m+n];
     int i = 0, j = 0, k = 0;
 
@@ -44,4 +38,6 @@ void merge(int* nums1, int nums1Size, int m, int* nums2, int nums2Size, int n) {
     }
 
 }
-*/
+    
+return 0;
+}
